@@ -1,0 +1,11 @@
+{
+  "name": "product-researcher",
+  "description": "Super-researcher for feature ideation, competitor analysis, roadmapping, and high-level specs",
+  "version": "1.0.0",
+  "author": {
+    "name": "Whiskey House"
+  },
+  "license": "MIT",
+  "keywords": ["research", "competitor-analysis", "roadmapping", "ideation", "product"],
+  "skills": "./skills/"
+}
